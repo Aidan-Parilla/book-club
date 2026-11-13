@@ -1,12 +1,15 @@
 # The book club
 
-Members: all of us
+Members:
+
+* Nat
+* Landrie
+* Ronan
+* Aidan
 
 ## Circe notes
 
 ![circe](circe.jpg)
-
-**Schedule**: Finish the book for 10-22, the date of the third session
 
 [First session, 9-24](circe-9-24.md)
 
@@ -24,4 +27,13 @@ Just had to throw these in there
 
 ![hitchhikers](hitchhikers.jpg)
 
-**Schedule**: Read some amount of the book for 11-5, the next session
+[First session, 11-5](hitchhikeres/hitchhikers-11-5.md)
+
+[Second session, 11-12](hitchhikeres/hitchhikers-11-12.md)
+
+## Slewfoot
+
+![slewfoot](slewfoot.avif)
+
+**Schedule:** *Read 150 pages (up to all the pictures) for 11-24
+(which is a tuesday)*
