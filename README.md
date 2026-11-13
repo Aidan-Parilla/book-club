@@ -27,9 +27,9 @@ Just had to throw these in there
 
 ![hitchhikers](hitchhikers.jpg)
 
-[First session, 11-5](hitchhikeres/hitchhikers-11-5.md)
+[First session, 11-5](hitchhikers/hitchhikers-11-5.md)
 
-[Second session, 11-12](hitchhikeres/hitchhikers-11-12.md)
+[Second session, 11-12](hitchhikers/hitchhikers-11-12.md)
 
 ## Slewfoot
 
